@@ -13,5 +13,6 @@
     flex-direction: column;
     background-size: cover;
     background-position: center;
-    background-image: url('https://wallpapers.com/images/hd/digimon-background-0c5z28n63449d41g.jpg');
+    /*background-image: url('https://wallpapers.com/images/hd/digimon-background-0c5z28n63449d41g.jpg');*/
+    background-color: black;
 }
